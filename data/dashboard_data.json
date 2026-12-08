@@ -1,0 +1,910 @@
+{
+  "metadata": {
+    "last_update": "2026Q3",
+    "indicator_names": {
+      "SEG_BAL": "Balance de Criminalidad",
+      "SEG_CRI": "Tasa de Delitos",
+      "LIB_ODI": "Delitos de Odio",
+      "LIB_SEX": "Violencia Género",
+      "GOB_DES": "Desafección Institucional",
+      "GOB_EFF": "Eficacia Institucional",
+      "SOC_ASO": "Asociacionismo",
+      "SOC_PAR_enlazado": "Participación Electoral",
+      "INV_HIP": "Hipotecas",
+      "INV_IED": "Inversión Extranjera",
+      "EMP_NAT": "Nacimientos Empresas",
+      "EMP_SOC": "Sociedades Mercantiles",
+      "INF_BAN": "Bancarización",
+      "INF_TRA": "Tráfico Ferroviario",
+      "ECO_RBHpc": "Renta Bruta Habitante",
+      "ECO_COL_sal": "Coste Salarial Real",
+      "VID_ARO": "Población fuera de la pobreza",
+      "VID_PAR": "Tasa de ocupación",
+      "SAL_ESP": "Esperanza de Vida",
+      "SAL_SAT_enlazado": "Satisfacción Sanitaria",
+      "EDU_ABA": "Población que acaba educación obligatoria",
+      "EDU_SUP": "Educación Superior",
+      "CON_IDI": "Inversión I+D",
+      "CON_OCI": "Ocupación Conocimiento"
+    },
+    "structure": {
+      "Sociedades Inclusivas": {
+        "1. Seguridad": [
+          "SEG_BAL",
+          "SEG_CRI"
+        ],
+        "2. Libertad": [
+          "LIB_ODI",
+          "LIB_SEX"
+        ],
+        "3. Gobernanza": [
+          "GOB_DES",
+          "GOB_EFF"
+        ],
+        "4. Capital Social": [
+          "SOC_ASO",
+          "SOC_PAR_enlazado"
+        ]
+      },
+      "Economías Abiertas": {
+        "5. Inversión": [
+          "INV_HIP",
+          "INV_IED"
+        ],
+        "6. Empresas": [
+          "EMP_NAT",
+          "EMP_SOC"
+        ],
+        "7. Infraestructura": [
+          "INF_BAN",
+          "INF_TRA"
+        ],
+        "8. Calidad Económica": [
+          "ECO_RBHpc",
+          "ECO_COL_sal"
+        ]
+      },
+      "Personas Empoderadas": {
+        "9. Vida": [
+          "VID_ARO",
+          "VID_PAR"
+        ],
+        "10. Salud": [
+          "SAL_ESP",
+          "SAL_SAT_enlazado"
+        ],
+        "11. Educación": [
+          "EDU_ABA",
+          "EDU_SUP"
+        ],
+        "12. Conocimiento": [
+          "CON_IDI",
+          "CON_OCI"
+        ]
+      }
+    }
+  },
+  "evolution": {
+    "labels": [
+      "2016Q1",
+      "2016Q2",
+      "2016Q3",
+      "2016Q4",
+      "2017Q1",
+      "2017Q2",
+      "2017Q3",
+      "2017Q4",
+      "2018Q1",
+      "2018Q2",
+      "2018Q3",
+      "2018Q4",
+      "2019Q1",
+      "2019Q2",
+      "2019Q3",
+      "2019Q4",
+      "2020Q1",
+      "2020Q2",
+      "2020Q3",
+      "2020Q4",
+      "2021Q1",
+      "2021Q2",
+      "2021Q3",
+      "2021Q4",
+      "2022Q1",
+      "2022Q2",
+      "2022Q3",
+      "2022Q4",
+      "2023Q1",
+      "2023Q2",
+      "2023Q3",
+      "2023Q4",
+      "2024Q1",
+      "2024Q2",
+      "2024Q3",
+      "2024Q4",
+      "2025Q1",
+      "2025Q2",
+      "2025Q3",
+      "2025Q4",
+      "2026Q1",
+      "2026Q2",
+      "2026Q3"
+    ],
+    "and_global": [
+      52.09,
+      52.11,
+      51.12,
+      51.98,
+      51.51,
+      51.19,
+      52.2,
+      52.26,
+      52.98,
+      52.28,
+      52.96,
+      52.33,
+      52.55,
+      53.77,
+      52.51,
+      54.26,
+      54.24,
+      52.58,
+      54.26,
+      53.44,
+      54.43,
+      53.8,
+      54.77,
+      55.1,
+      56.37,
+      56.22,
+      55.86,
+      55.29,
+      53.07,
+      53.43,
+      53.65,
+      52.64,
+      53.67,
+      55.06,
+      55.18,
+      55.19,
+      54.89,
+      55.84,
+      56.33,
+      56.58,
+      57.47,
+      58.28,
+      58.03
+    ],
+    "esp_global": [
+      61.02,
+      61.22,
+      60.18,
+      60.63,
+      60.98,
+      59.89,
+      60.59,
+      60.56,
+      61.13,
+      62.04,
+      63.12,
+      62.89,
+      63.55,
+      63.15,
+      60.66,
+      61.59,
+      61.3,
+      58.93,
+      61.49,
+      62.21,
+      62.83,
+      63.36,
+      63.17,
+      63.28,
+      62.75,
+      62.3,
+      62.34,
+      61.71,
+      61.81,
+      61.86,
+      61.68,
+      60.93,
+      61.42,
+      62.73,
+      63.15,
+      62.88,
+      62.4,
+      62.34,
+      62.26,
+      62.54,
+      62.97,
+      63.07,
+      62.79
+    ],
+    "and_dominios": {
+      "Sociedades Inclusivas": [
+        60.16,
+        60.24,
+        57.72,
+        60.08,
+        58.62,
+        57.74,
+        58.76,
+        59.31,
+        60.68,
+        57.03,
+        58.46,
+        57.39,
+        57.9,
+        58.86,
+        54.51,
+        57.84,
+        58.94,
+        69.12,
+        61.73,
+        60.83,
+        61.89,
+        61.88,
+        60.35,
+        59.32,
+        57.81,
+        56.76,
+        56.39,
+        54.85,
+        52.61,
+        53.53,
+        54.03,
+        50.86,
+        52.13,
+        52.97,
+        53.85,
+        52.15,
+        52.79,
+        51.94,
+        51.01,
+        51.8,
+        53.26,
+        53.96,
+        53.12
+      ],
+      "Economías Abiertas": [
+        39.42,
+        39.52,
+        38.57,
+        38.83,
+        38.7,
+        38.34,
+        39.46,
+        38.97,
+        39.9,
+        40.72,
+        40.99,
+        40.16,
+        40.25,
+        42.24,
+        42.0,
+        43.25,
+        41.88,
+        32.51,
+        39.84,
+        38.56,
+        40.13,
+        38.71,
+        41.74,
+        42.99,
+        46.92,
+        47.1,
+        46.2,
+        46.01,
+        42.15,
+        41.94,
+        41.71,
+        42.03,
+        43.54,
+        46.16,
+        45.42,
+        47.35,
+        46.12,
+        49.26,
+        51.2,
+        51.2,
+        51.92,
+        53.09,
+        53.18
+      ],
+      "Personas Empoderadas": [
+        59.61,
+        59.44,
+        59.99,
+        60.2,
+        60.25,
+        60.58,
+        61.34,
+        61.75,
+        61.42,
+        61.54,
+        61.98,
+        62.18,
+        62.28,
+        62.53,
+        63.26,
+        63.87,
+        64.66,
+        64.69,
+        64.96,
+        65.07,
+        64.93,
+        65.03,
+        65.22,
+        65.59,
+        66.04,
+        66.46,
+        66.9,
+        66.97,
+        67.41,
+        67.92,
+        68.5,
+        68.23,
+        68.12,
+        68.25,
+        68.68,
+        68.08,
+        67.91,
+        68.07,
+        68.45,
+        68.29,
+        68.64,
+        69.09,
+        69.18
+      ]
+    }
+  },
+  "current": {
+    "periodo": "2026Q3",
+    "and": {
+      "global": 58.03,
+      "momentum_global": -0.25,
+      "dominios": {
+        "Sociedades Inclusivas": 53.12,
+        "Economías Abiertas": 53.18,
+        "Personas Empoderadas": 69.18
+      },
+      "momentum_dominios": {
+        "Sociedades Inclusivas": -0.84,
+        "Economías Abiertas": 0.08,
+        "Personas Empoderadas": 0.09
+      },
+      "pilares": {
+        "1. Seguridad": 41.8,
+        "2. Libertad": 54.3,
+        "3. Gobernanza": 41.7,
+        "4. Capital Social": 84.1,
+        "5. Inversión": 31.9,
+        "6. Empresas": 67.9,
+        "7. Infraestructura": 54.8,
+        "8. Calidad Económica": 67.3,
+        "9. Vida": 84.1,
+        "10. Salud": 87.9,
+        "11. Educación": 80.5,
+        "12. Conocimiento": 38.5
+      },
+      "momentum_pilares": {
+        "1. Seguridad": -0.04,
+        "2. Libertad": 0.14,
+        "3. Gobernanza": -2.97,
+        "4. Capital Social": 0.38,
+        "5. Inversión": -0.14,
+        "6. Empresas": 0.25,
+        "7. Infraestructura": 0.23,
+        "8. Calidad Económica": 0.18,
+        "9. Vida": -0.23,
+        "10. Salud": -0.84,
+        "11. Educación": 0.98,
+        "12. Conocimiento": 0.2
+      },
+      "indicadores": {
+        "SEG_BAL": 52.2,
+        "SEG_CRI": 33.5,
+        "LIB_ODI": 63.7,
+        "LIB_SEX": 46.3,
+        "GOB_DES": 38.1,
+        "GOB_EFF": 45.6,
+        "SOC_ASO": 77.0,
+        "SOC_PAR_enlazado": 91.9,
+        "INV_HIP": 85.3,
+        "INV_IED": 11.9,
+        "EMP_NAT": 82.7,
+        "EMP_SOC": 55.8,
+        "INF_BAN": 95.8,
+        "INF_TRA": 31.3,
+        "ECO_RBHpc": 60.0,
+        "ECO_COL_sal": 75.6,
+        "VID_ARO": 79.6,
+        "VID_PAR": 88.9,
+        "SAL_ESP": 96.1,
+        "SAL_SAT_enlazado": 80.3,
+        "EDU_ABA": 89.9,
+        "EDU_SUP": 72.1,
+        "CON_IDI": 37.6,
+        "CON_OCI": 39.4
+      },
+      "momentum_yoy": [
+        {
+          "Trimestre": "2017Q1",
+          "Variacion_Total": -0.5859996453024081,
+          "Sociedades Inclusivas": -0.4496032360110841,
+          "Economías Abiertas": -0.3202975969310679,
+          "Personas Empoderadas": 0.18390118763975924
+        },
+        {
+          "Trimestre": "2017Q2",
+          "Variacion_Total": -0.9280330941115196,
+          "Sociedades Inclusivas": -0.7315252653106721,
+          "Economías Abiertas": -0.5229599916561188,
+          "Personas Empoderadas": 0.3264521628552638
+        },
+        {
+          "Trimestre": "2017Q3",
+          "Variacion_Total": 1.0793062556586577,
+          "Sociedades Inclusivas": 0.30790881361070915,
+          "Economías Abiertas": 0.3905516740140405,
+          "Personas Empoderadas": 0.3808457680338928
+        },
+        {
+          "Trimestre": "2017Q4",
+          "Variacion_Total": 0.2784240389303889,
+          "Sociedades Inclusivas": -0.22354990209182254,
+          "Economías Abiertas": 0.06277904821693593,
+          "Personas Empoderadas": 0.4391948928053064
+        },
+        {
+          "Trimestre": "2018Q1",
+          "Variacion_Total": 1.4736472466296746,
+          "Sociedades Inclusivas": 0.6012994296388793,
+          "Economías Abiertas": 0.535990247993362,
+          "Personas Empoderadas": 0.3363575689974411
+        },
+        {
+          "Trimestre": "2018Q2",
+          "Variacion_Total": 1.0977316107214747,
+          "Sociedades Inclusivas": -0.2122111635328515,
+          "Economías Abiertas": 1.0385360132177481,
+          "Personas Empoderadas": 0.27140676103658545
+        },
+        {
+          "Trimestre": "2018Q3",
+          "Variacion_Total": 0.7622892830343773,
+          "Sociedades Inclusivas": -0.09149912672483711,
+          "Economías Abiertas": 0.6701502945563689,
+          "Personas Empoderadas": 0.18363811520282994
+        },
+        {
+          "Trimestre": "2018Q4",
+          "Variacion_Total": 0.07283246946948907,
+          "Sociedades Inclusivas": -0.5720294374078665,
+          "Economías Abiertas": 0.5235127555563053,
+          "Personas Empoderadas": 0.12134915132103476
+        },
+        {
+          "Trimestre": "2019Q1",
+          "Variacion_Total": -0.4302543285295428,
+          "Sociedades Inclusivas": -0.8254169379322198,
+          "Economías Abiertas": 0.15247457743926968,
+          "Personas Empoderadas": 0.24268803196339955
+        },
+        {
+          "Trimestre": "2019Q2",
+          "Variacion_Total": 1.489177282676458,
+          "Sociedades Inclusivas": 0.5589745548304806,
+          "Economías Abiertas": 0.6490200915031457,
+          "Personas Empoderadas": 0.2811826363428161
+        },
+        {
+          "Trimestre": "2019Q3",
+          "Variacion_Total": -0.44717011868596757,
+          "Sociedades Inclusivas": -1.2296790862838662,
+          "Economías Abiertas": 0.4241299430711488,
+          "Personas Empoderadas": 0.3583790245267733
+        },
+        {
+          "Trimestre": "2019Q4",
+          "Variacion_Total": 1.9319265611645662,
+          "Sociedades Inclusivas": 0.13807826112018393,
+          "Economías Abiertas": 1.315637700614818,
+          "Personas Empoderadas": 0.47821059942957983
+        },
+        {
+          "Trimestre": "2020Q1",
+          "Variacion_Total": 1.6928895864990707,
+          "Sociedades Inclusivas": 0.31861258786098556,
+          "Economías Abiertas": 0.7045841123561868,
+          "Personas Empoderadas": 0.6696928862818743
+        },
+        {
+          "Trimestre": "2020Q2",
+          "Variacion_Total": -1.1892806507659301,
+          "Sociedades Inclusivas": 2.8479923564541076,
+          "Economías Abiertas": -4.638651947985963,
+          "Personas Empoderadas": 0.6013789407659488
+        },
+        {
+          "Trimestre": "2020Q3",
+          "Variacion_Total": 1.7482138145215913,
+          "Sociedades Inclusivas": 2.2145756332218847,
+          "Economías Abiertas": -0.9388147523396104,
+          "Personas Empoderadas": 0.4724529336393325
+        },
+        {
+          "Trimestre": "2020Q4",
+          "Variacion_Total": -0.8234116359457815,
+          "Sociedades Inclusivas": 0.9024984812860054,
+          "Economías Abiertas": -2.058579573224506,
+          "Personas Empoderadas": 0.3326694559927191
+        },
+        {
+          "Trimestre": "2021Q1",
+          "Variacion_Total": 0.18404544516550914,
+          "Sociedades Inclusivas": 0.8834364243702106,
+          "Economías Abiertas": -0.7738562728857306,
+          "Personas Empoderadas": 0.07446529368105317
+        },
+        {
+          "Trimestre": "2021Q2",
+          "Variacion_Total": 1.220623699792469,
+          "Sociedades Inclusivas": -1.9643176819819355,
+          "Economías Abiertas": 3.0912526025176814,
+          "Personas Empoderadas": 0.0936887792567074
+        },
+        {
+          "Trimestre": "2021Q3",
+          "Variacion_Total": 0.5101451252139668,
+          "Sociedades Inclusivas": -0.4107100454060109,
+          "Economías Abiertas": 0.8486178178742972,
+          "Personas Empoderadas": 0.07223735274570461
+        },
+        {
+          "Trimestre": "2021Q4",
+          "Variacion_Total": 1.6588818461362465,
+          "Sociedades Inclusivas": -0.45371346106182575,
+          "Economías Abiertas": 1.9673673219828909,
+          "Personas Empoderadas": 0.14522798521515715
+        },
+        {
+          "Trimestre": "2022Q1",
+          "Variacion_Total": 1.9431296116698178,
+          "Sociedades Inclusivas": -1.2579995015430425,
+          "Economías Abiertas": 2.8878759240345993,
+          "Personas Empoderadas": 0.31325318917829365
+        },
+        {
+          "Trimestre": "2022Q2",
+          "Variacion_Total": 2.4153069344172096,
+          "Sociedades Inclusivas": -1.5822902237358973,
+          "Economías Abiertas": 3.5997662437035216,
+          "Personas Empoderadas": 0.3978309144495854
+        },
+        {
+          "Trimestre": "2022Q3",
+          "Variacion_Total": 1.0877558057643881,
+          "Sociedades Inclusivas": -1.253354185754804,
+          "Economías Abiertas": 1.8714259151841903,
+          "Personas Empoderadas": 0.46968407633495274
+        },
+        {
+          "Trimestre": "2022Q4",
+          "Variacion_Total": 0.19067173382173763,
+          "Sociedades Inclusivas": -1.4422315968656219,
+          "Economías Abiertas": 1.249271782257848,
+          "Personas Empoderadas": 0.3836315484295441
+        },
+        {
+          "Trimestre": "2023Q1",
+          "Variacion_Total": -3.298797030970789,
+          "Sociedades Inclusivas": -1.7193941042793688,
+          "Economías Abiertas": -1.9539881616641157,
+          "Personas Empoderadas": 0.37458523497263885
+        },
+        {
+          "Trimestre": "2023Q2",
+          "Variacion_Total": -2.7916619970492462,
+          "Sociedades Inclusivas": -1.068521122939294,
+          "Economías Abiertas": -2.1196996158077903,
+          "Personas Empoderadas": 0.39655874169785454
+        },
+        {
+          "Trimestre": "2023Q3",
+          "Variacion_Total": -2.2115482030017617,
+          "Sociedades Inclusivas": -0.778243531544829,
+          "Economías Abiertas": -1.8642894275370965,
+          "Personas Empoderadas": 0.43098475608016373
+        },
+        {
+          "Trimestre": "2023Q4",
+          "Variacion_Total": -2.653868688423209,
+          "Sociedades Inclusivas": -1.3574878226963498,
+          "Economías Abiertas": -1.6293677741886787,
+          "Personas Empoderadas": 0.3329869084617957
+        },
+        {
+          "Trimestre": "2024Q1",
+          "Variacion_Total": 0.5983028114704112,
+          "Sociedades Inclusivas": -0.16218704999105032,
+          "Economías Abiertas": 0.5760953918176432,
+          "Personas Empoderadas": 0.184394469643842
+        },
+        {
+          "Trimestre": "2024Q2",
+          "Variacion_Total": 1.6296460882990615,
+          "Sociedades Inclusivas": -0.19137649054509903,
+          "Economías Abiertas": 1.7311103579945513,
+          "Personas Empoderadas": 0.08991222084957722
+        },
+        {
+          "Trimestre": "2024Q3",
+          "Variacion_Total": 1.5309900466790367,
+          "Sociedades Inclusivas": -0.06135055151895347,
+          "Economías Abiertas": 1.5447016025025275,
+          "Personas Empoderadas": 0.04763899569547053
+        },
+        {
+          "Trimestre": "2024Q4",
+          "Variacion_Total": 2.5559776460100423,
+          "Sociedades Inclusivas": 0.45224560552970294,
+          "Economías Abiertas": 2.1429250722037048,
+          "Personas Empoderadas": -0.039193031723389476
+        },
+        {
+          "Trimestre": "2025Q1",
+          "Variacion_Total": 1.2150229675309134,
+          "Sociedades Inclusivas": 0.2272310203702694,
+          "Economías Abiertas": 1.0429911824243792,
+          "Personas Empoderadas": -0.05519923526372702
+        },
+        {
+          "Trimestre": "2025Q2",
+          "Variacion_Total": 0.7876520457143457,
+          "Sociedades Inclusivas": -0.3644219895556084,
+          "Economías Abiertas": 1.2027050025024377,
+          "Personas Empoderadas": -0.05063096723244275
+        },
+        {
+          "Trimestre": "2025Q3",
+          "Variacion_Total": 1.156747993194358,
+          "Sociedades Inclusivas": -1.0048534528985276,
+          "Economías Abiertas": 2.2248456584768888,
+          "Personas Empoderadas": -0.06324421238398656
+        },
+        {
+          "Trimestre": "2025Q4",
+          "Variacion_Total": 1.3847727848676783,
+          "Sociedades Inclusivas": -0.12698925173478234,
+          "Economías Abiertas": 1.4537488455572192,
+          "Personas Empoderadas": 0.058013191045299464
+        },
+        {
+          "Trimestre": "2026Q1",
+          "Variacion_Total": 2.5838307623996144,
+          "Sociedades Inclusivas": 0.16523061318254767,
+          "Economías Abiertas": 2.2172453656440108,
+          "Personas Empoderadas": 0.20135478357303935
+        },
+        {
+          "Trimestre": "2026Q2",
+          "Variacion_Total": 2.4331479770085878,
+          "Sociedades Inclusivas": 0.7261206687998958,
+          "Economías Abiertas": 1.4236951592641822,
+          "Personas Empoderadas": 0.2833321489445096
+        },
+        {
+          "Trimestre": "2026Q3",
+          "Variacion_Total": 1.694845614676403,
+          "Sociedades Inclusivas": 0.7701924320627757,
+          "Economías Abiertas": 0.7221272321036533,
+          "Personas Empoderadas": 0.20252595050993177
+        }
+      ],
+      "diagnostico": {
+        "indicadores_ranking": [
+          {
+            "code": "INV_IED",
+            "name": "Inversión Extranjera",
+            "score": 11.9
+          },
+          {
+            "code": "INF_TRA",
+            "name": "Tráfico Ferroviario",
+            "score": 31.3
+          },
+          {
+            "code": "SEG_CRI",
+            "name": "Tasa de Delitos",
+            "score": 33.5
+          },
+          {
+            "code": "CON_IDI",
+            "name": "Inversión I+D",
+            "score": 37.6
+          },
+          {
+            "code": "GOB_DES",
+            "name": "Desafección Institucional",
+            "score": 38.1
+          },
+          {
+            "code": "CON_OCI",
+            "name": "Ocupación Conocimiento",
+            "score": 39.4
+          },
+          {
+            "code": "GOB_EFF",
+            "name": "Eficacia Institucional",
+            "score": 45.6
+          },
+          {
+            "code": "LIB_SEX",
+            "name": "Violencia Género",
+            "score": 46.3
+          },
+          {
+            "code": "SEG_BAL",
+            "name": "Balance de Criminalidad",
+            "score": 52.2
+          },
+          {
+            "code": "EMP_SOC",
+            "name": "Sociedades Mercantiles",
+            "score": 55.8
+          },
+          {
+            "code": "ECO_RBHpc",
+            "name": "Renta Bruta Habitante",
+            "score": 60.0
+          },
+          {
+            "code": "LIB_ODI",
+            "name": "Delitos de Odio",
+            "score": 63.7
+          },
+          {
+            "code": "EDU_SUP",
+            "name": "Educación Superior",
+            "score": 72.1
+          },
+          {
+            "code": "ECO_COL_sal",
+            "name": "Coste Salarial Real",
+            "score": 75.6
+          },
+          {
+            "code": "SOC_ASO",
+            "name": "Asociacionismo",
+            "score": 77.0
+          },
+          {
+            "code": "VID_ARO",
+            "name": "Población fuera de la pobreza",
+            "score": 79.6
+          },
+          {
+            "code": "SAL_SAT_enlazado",
+            "name": "Satisfacción Sanitaria",
+            "score": 80.3
+          },
+          {
+            "code": "EMP_NAT",
+            "name": "Nacimientos Empresas",
+            "score": 82.7
+          },
+          {
+            "code": "INV_HIP",
+            "name": "Hipotecas",
+            "score": 85.3
+          },
+          {
+            "code": "VID_PAR",
+            "name": "Tasa de ocupación",
+            "score": 88.9
+          },
+          {
+            "code": "EDU_ABA",
+            "name": "Población que acaba educación obligatoria",
+            "score": 89.9
+          },
+          {
+            "code": "SOC_PAR_enlazado",
+            "name": "Participación Electoral",
+            "score": 91.9
+          },
+          {
+            "code": "INF_BAN",
+            "name": "Bancarización",
+            "score": 95.8
+          },
+          {
+            "code": "SAL_ESP",
+            "name": "Esperanza de Vida",
+            "score": 96.1
+          }
+        ],
+        "penalizacion_pilares": {
+          "1. Seguridad": 1.03,
+          "2. Libertad": 0.69,
+          "3. Gobernanza": 0.17,
+          "4. Capital Social": 0.33,
+          "5. Inversión": 16.72,
+          "6. Empresas": 1.32,
+          "7. Infraestructura": 8.77,
+          "8. Calidad Económica": 0.45,
+          "9. Vida": 0.13,
+          "10. Salud": 0.35,
+          "11. Educación": 0.49,
+          "12. Conocimiento": 0.01
+        }
+      }
+    },
+    "esp": {
+      "global": 62.79,
+      "dominios": {
+        "Sociedades Inclusivas": 47.03,
+        "Economías Abiertas": 65.26,
+        "Personas Empoderadas": 80.66
+      },
+      "pilares": {
+        "1. Seguridad": 35.0,
+        "2. Libertad": 44.4,
+        "3. Gobernanza": 35.8,
+        "4. Capital Social": 87.9,
+        "5. Inversión": 50.6,
+        "6. Empresas": 68.6,
+        "7. Infraestructura": 65.1,
+        "8. Calidad Económica": 80.2,
+        "9. Vida": 91.3,
+        "10. Salud": 95.0,
+        "11. Educación": 84.6,
+        "12. Conocimiento": 57.7
+      },
+      "indicadores": {
+        "SEG_BAL": 40.4,
+        "SEG_CRI": 30.3,
+        "LIB_ODI": 52.8,
+        "LIB_SEX": 37.3,
+        "GOB_DES": 38.4,
+        "GOB_EFF": 33.3,
+        "SOC_ASO": 83.4,
+        "SOC_PAR_enlazado": 92.7,
+        "INV_HIP": 78.7,
+        "INV_IED": 32.6,
+        "EMP_NAT": 83.4,
+        "EMP_SOC": 56.4,
+        "INF_BAN": 95.8,
+        "INF_TRA": 44.3,
+        "ECO_RBHpc": 73.9,
+        "ECO_COL_sal": 87.1,
+        "VID_ARO": 89.0,
+        "VID_PAR": 93.7,
+        "SAL_ESP": 97.5,
+        "SAL_SAT_enlazado": 92.5,
+        "EDU_ABA": 90.5,
+        "EDU_SUP": 79.1,
+        "CON_IDI": 55.7,
+        "CON_OCI": 59.7
+      }
+    }
+  },
+  "bottlenecks": [
+    {
+      "code": "INV_IED",
+      "name": "Inversión Extranjera",
+      "value": 11.9
+    },
+    {
+      "code": "INF_TRA",
+      "name": "Tráfico Ferroviario",
+      "value": 31.3
+    },
+    {
+      "code": "SEG_CRI",
+      "name": "Tasa de Delitos",
+      "value": 33.5
+    }
+  ]
+}
